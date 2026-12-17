@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "AVENGERS: DOOMSDAY — Cinematic Scroll Experience",
   description,
-  authors: [{ name: "Shreyansh" }],
+  authors: [{ name: "Shreyansh", url: "https://github.com/sn7449932-dev" }],
   creator: "Shreyansh",
   keywords: [
     "Avengers",

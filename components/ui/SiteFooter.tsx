@@ -23,7 +23,13 @@ const NAV = [
   { label: "Story", unit: NAV_TARGETS.universe },
   { label: "Timeline", unit: NAV_TARGETS.trailers },
 ] as const;
-const SOCIAL = ["Instagram", "X", "YouTube"];
+const SOCIAL = [
+  { label: "GitHub", href: "https://github.com/sn7449932-dev" },
+  { label: "Repository", href: "https://github.com/sn7449932-dev/avengers-doomsday" },
+  { label: "Instagram", href: "#" },
+  { label: "X", href: "#" },
+  { label: "YouTube", href: "#" },
+] as const;
 
 export default function SiteFooter() {
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -85,9 +91,15 @@ export default function SiteFooter() {
           <div>
             <div className={styles.colHead}>Follow</div>
             <div className={styles.social}>
-              {SOCIAL.map((l) => (
-                <a key={l} href="#" onClick={noop}>
-                  {l}
+              {SOCIAL.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  target={item.href !== "#" ? "_blank" : undefined}
+                  rel={item.href !== "#" ? "noopener noreferrer" : undefined}
+                  onClick={item.href === "#" ? noop : undefined}
+                >
+                  {item.label}
                 </a>
               ))}
             </div>
@@ -96,8 +108,20 @@ export default function SiteFooter() {
 
         <div className={styles.rule} />
         <div className={styles.base}>
-          <span>© 2026 Shreyansh · Fan concept, not affiliated with Marvel.</span>
-          <span>Built by Shreyansh as a cinematic web experience.</span>
+          <span>
+            © 2026{" "}
+            <a href="https://github.com/sn7449932-dev" target="_blank" rel="noopener noreferrer">
+              Shreyansh
+            </a>{" "}
+            · Fan concept, not affiliated with Marvel.
+          </span>
+          <span>
+            Built by{" "}
+            <a href="https://github.com/sn7449932-dev" target="_blank" rel="noopener noreferrer">
+              Shreyansh
+            </a>{" "}
+            as a cinematic web experience.
+          </span>
         </div>
       </footer>
     </div>

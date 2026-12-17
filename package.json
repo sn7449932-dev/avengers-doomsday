@@ -1,7 +1,16 @@
 {
   "name": "avengers-doomsday",
   "version": "0.1.0",
-  "author": "Shreyansh",
+  "author": {
+    "name": "Shreyansh",
+    "email": "sn7449932@gmail.com",
+    "url": "https://github.com/sn7449932-dev"
+  },
+  "homepage": "https://sn7449932-dev.github.io/avengers-doomsday",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sn7449932-dev/avengers-doomsday.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",
