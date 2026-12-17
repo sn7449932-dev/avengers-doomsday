@@ -4,7 +4,7 @@ A scroll-driven cinematic web experience built with **Next.js**, **React Three F
 
 - **Live Demo:** https://sn7449932-dev.github.io/avengers-doomsday/
 - **Repository:** https://github.com/sn7449932-dev/avengers-doomsday
-- **Author:** [Shreyansh](https://github.com/sn7449932-dev)
+- **Author:** [Shreyansh](https://github.com/sn7449932-dev) · [LinkedIn](https://www.linkedin.com/in/shreyansh-80b703392/)
 
 ---
 

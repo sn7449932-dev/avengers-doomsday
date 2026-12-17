@@ -25,6 +25,7 @@ const NAV = [
 ] as const;
 const SOCIAL = [
   { label: "GitHub", href: "https://github.com/sn7449932-dev" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/shreyansh-80b703392/" },
   { label: "Repository", href: "https://github.com/sn7449932-dev/avengers-doomsday" },
   { label: "Instagram", href: "#" },
   { label: "X", href: "#" },
